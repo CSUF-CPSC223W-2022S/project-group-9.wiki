@@ -2,7 +2,7 @@
 Authors:
 1. Justin Lieng (jlieng@csu.fullerton.edu)
 2. Nicholas Chung (minsuhk@csu.fullerton.edu)
-3. Daniel Truong (andhuy1202@csu.fuillerton.edu)
+3. Daniel Truong (anhduy1202@csu.fuillerton.edu)
 
 ## Background and motivation
 
