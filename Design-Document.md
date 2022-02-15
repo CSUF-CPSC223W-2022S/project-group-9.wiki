@@ -5,7 +5,7 @@ Authors:
 3. Daniel Truong (anhduy1202@csu.fuillerton.edu)
 
 ## Background and motivation
-
+We made this project in order to figure out what the students of CSUF really think about the food offered on campus.
 ### Summary
 
 ## Features
