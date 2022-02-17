@@ -5,10 +5,10 @@ Authors:
 3. Daniel Truong (anhduy1202@csu.fuillerton.edu)
 
 ## Background and motivation
-We made this project in order to figure out what the students of CSUF really think about the food offered on campus.
+There are constantly new students at Cal State Fullerton, whether it's first years or transfers. We want to provide a tool that can be utilized by not only those new students but all students of Cal State Fullerton in order to help them discover their food options and also provide feedback on them.
 
 ### Summary
-Students will be providing anonymous feedback for food vendors of their choosing. 
+In our app, students can discover the food options of Cal State Fullerton and leave reviews which can be anonymous. Our app is useful for those who need more information on food places.
 
 ## Features
 <Feature 1 (Developer Name)> - <Describe the purpose of the feature to help the reader imagine how this feature will work. If available, provide mock screens and descriptions of related features.>
