@@ -11,13 +11,9 @@ There are constantly new students at Cal State Fullerton, whether it's first yea
 In our app, students can discover the food options of Cal State Fullerton and leave reviews which can be anonymous. Our app is useful for those who need more information on food places.
 
 ## Features
-<Feature 1: Sign Up (Developer Name)> - <Describe the purpose of the feature to help the reader imagine how this feature will work. If available, provide mock screens and descriptions of related features.>
+<Feature #: (Developer Name)> - <Describe the purpose of the feature to help the reader imagine how this feature will work. If available, provide mock screens and descriptions of related features.>
 
-<Feature 2 (Developer Name)> - <Describe the purpose of the feature to help the reader imagine how this feature will work. If available, provide mock screens and descriptions of related features.>
-
-<Feature 3 (Developer Name)> - <Describe the purpose of the feature to help the reader imagine how this feature will work. If available, provide mock screens and descriptions of related features.>
-
-<Feature 4 (Developer Name)> - <Describe the purpose of the feature to help the reader imagine how this feature will work. If available, provide mock screens and descriptions of related features.>
+Feature 1: Displaying the food - Displays the food options of CSUF with a picture and the name of the food place.
 
 
 
