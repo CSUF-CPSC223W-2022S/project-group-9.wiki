@@ -17,7 +17,7 @@ Feature 1: Displaying the food (Nicholas Chung) - Displays the food options of C
 
 Feature 2: Sign up (Daniel Truong) - People can create an account on our app and will become a member.
 
-Feature 3: Reviews (Justin Lieng) - Members of the app can write reviews for the food places of CSUF.
+Feature 3: Reviews (Justin Lieng) - Members of the app will be able to write reviews for the food places of CSUF.
 
 
 
