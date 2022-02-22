@@ -13,11 +13,11 @@ In our app, students can discover the food options of Cal State Fullerton and le
 ## Features
 <Feature #: (Developer Name)> - <Describe the purpose of the feature to help the reader imagine how this feature will work. If available, provide mock screens and descriptions of related features.>
 
-Feature 1: Displaying the food (Nicholas Chung)- Displays the food options of CSUF with a picture and the name of the food place.
+Feature 1: Displaying the food (Nicholas Chung) - Displays the food options of CSUF with a picture and the name of the food place.
 
-Feature 2: Sign up (Daniel Truong)
+Feature 2: Sign up (Daniel Truong) - People can create an account on our app and will become a member.
 
-Feature 3: Reviews (Justin Lieng)
+Feature 3: Reviews (Justin Lieng) - Members of the app can write reviews for the food places of CSUF.
 
 
 
