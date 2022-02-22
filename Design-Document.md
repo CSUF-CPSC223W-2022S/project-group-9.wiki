@@ -15,6 +15,10 @@ In our app, students can discover the food options of Cal State Fullerton and le
 
 Feature 1: Displaying the food - Displays the food options of CSUF with a picture and the name of the food place.
 
+Feature 2: 
+
+Feature 3:
+
 
 
 
