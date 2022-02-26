@@ -1,3 +1,12 @@
+# Description:
+Helpers: This folder is used to contain constants
+ViewModels: This folder is used to contain model for storyboard if we have any
+Views: This folder contains all Storyboard files which has all of our Viewcontroller UI
+Resources: This folder will be used to contain images
+Models: This folder is used to contain our class, structure, object definition,,,
+Controllers: This folder is used to contain file that write the logic of our ViewController
+
+# Architecture:
 ```
 TuffyFood
 │   .DS_Store
