@@ -13,9 +13,11 @@ TuffyFood
 │   GoogleService-Info.plist    
 │   Info.plist
 └─── Controllers
-│   │   AuthController.swift
 │   │   HomeScreenViewController.swift
-│   │   PlaceReviewsViewController.swft
+│   │   PlaceReviewsViewController.swift
+│   │   loginViewController.swift
+│   │   registerViewController.swift
+│   │   welcomeViewController.swift
 └─── Helpers
     │   Constants.swift
 └─── Models
