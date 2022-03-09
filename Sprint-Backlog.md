@@ -16,6 +16,8 @@
  - [ ] Creating test for reviews
 
 # Sprint 2
+
+## Milestones:
  - [ ] Fetching food places from Firebase and parse it to Restaurant Class
  - [ ] Use TableView to create UI for Home Screen (food) and Review Screen (reviews)
 
