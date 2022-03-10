@@ -34,11 +34,11 @@ Adding Cocoapods and Firebase Auth dependencies, creating multiple screen for mu
 #### Todo list:
 1. Describe what you plan to accomplish by the next code checkin. You can check the milestone list for reference.
 
-#### Developer 3 name:
-Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change. 
+#### Nicholas Chung:
+I added in the restaurantClass and restaurantObjects files. Class file sets up the usage of the objects file.
 
 #### Todo list:
-1. Describe what you plan to accomplish by the next code checkin. You can check the milestone list for reference.
+1. Make unit tests to make sure that the getter functions in the class file work properly.
 
 ### Check-in 2
 #### Justin Lieng:
@@ -53,11 +53,11 @@ Describe the changes made to your code since the last check-in. List any issues 
 #### Todo list:
 1. Describe what you plan to accomplish by the next code checkin. You can check the milestone list for reference.
 
-#### Developer 3 name:
-Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change. 
+#### Nicholas Chung:
+I created unit tests and I modified the restaurantClass file a bit to make it work with the unit tests.
 
 #### Todo list:
-1. Describe what you plan to accomplish by the next code checkin. You can check the milestone list for reference.
+1. Create a way to read restaurant information from Firebase database.
 
 
 ## Design
