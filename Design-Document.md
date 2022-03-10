@@ -40,7 +40,6 @@ Describe the changes made to your code since the last check-in. List any issues 
 #### Todo list:
 1. Describe what you plan to accomplish by the next code checkin. You can check the milestone list for reference.
 
-## Progress
 ### Check-in 2
 #### Justin Lieng:
 I completed writing the unit tests for the review class. Contrary to check-in 1, we decided to implement an anonymous feature so I edited the reviewClass.swift file and added that.
