@@ -20,5 +20,26 @@ Feature 2: Login/Registration (Daniel Truong) - Authorize user through email and
 
 Feature 3: Reviews (Justin Lieng) - Members of the app will be able to write reviews for the food places of CSUF.
 
+## Progress
+### Check-in 1
+#### Justin Lieng:
+I added a new file to the repository: reviewClass.swift. This file contains a class for the reviews which has the properties and methods necessary for a functioning review feature. One problem I encountered was whether to implement an anonymous feature because my group and I weren't sure yet if we wanted that feature. Deciding this would be based on if we wanted a log in feature for our app. We ultimately came to a consensus and did not implement the anonymous feature.
+
+#### Todo list:
+1. Describe what you plan to accomplish by the next code checkin. You can check the milestone list for reference.
+
+#### Developer 2 name:
+Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change. 
+
+#### Todo list:
+1. Describe what you plan to accomplish by the next code checkin. You can check the milestone list for reference.
+
+#### Developer 3 name:
+Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change. 
+
+#### Todo list:
+1. Describe what you plan to accomplish by the next code checkin. You can check the milestone list for reference.
+
+
 ## Design
 ![image](https://user-images.githubusercontent.com/58461444/155461841-b89ac261-367f-47ef-8d30-acea7b680441.png)
