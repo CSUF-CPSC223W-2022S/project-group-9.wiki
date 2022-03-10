@@ -26,7 +26,27 @@ Feature 3: Reviews (Justin Lieng) - Members of the app will be able to write rev
 I added a new file to the repository: reviewClass.swift. This file contains a class for the reviews which has the properties and methods necessary for a functioning review feature. One problem I encountered was whether to implement an anonymous feature because my group and I weren't sure yet if we wanted that feature. Deciding this would be based on if we wanted a log in feature for our app. We ultimately came to a consensus and did not implement the anonymous feature.
 
 #### Todo list:
+1. I plan on completing the unit tests for the feature that I worked on, which is reviews.
+
+#### Developer 2 name:
+Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change. 
+
+#### Todo list:
 1. Describe what you plan to accomplish by the next code checkin. You can check the milestone list for reference.
+
+#### Developer 3 name:
+Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change. 
+
+#### Todo list:
+1. Describe what you plan to accomplish by the next code checkin. You can check the milestone list for reference.
+
+## Progress
+### Check-in 2
+#### Justin Lieng:
+I completed writing the unit tests for the review class. Contrary to check-in 1, we decided to implement an anonymous feature so I edited the reviewClass.swift file and added that.
+
+#### Todo list:
+1. In the next check-in I hope to create more classes as needed and try to use the review class inside the screen view.
 
 #### Developer 2 name:
 Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change. 
