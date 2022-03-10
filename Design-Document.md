@@ -28,8 +28,8 @@ I added a new file to the repository: reviewClass.swift. This file contains a cl
 #### Todo list:
 1. I plan on completing the unit tests for the feature that I worked on, which is reviews.
 
-#### Developer 2 name:
-Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change. 
+#### Daniel; Truong:
+Adding Cocoapods and Firebase Auth dependencies, creating multiple screen for multi-screen navigation, refactor code files structure and architecture in MVC 
 
 #### Todo list:
 1. Describe what you plan to accomplish by the next code checkin. You can check the milestone list for reference.
