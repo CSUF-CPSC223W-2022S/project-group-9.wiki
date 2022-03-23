@@ -20,6 +20,11 @@ Feature 2: Login/Registration (Daniel Truong) - Authorize user through email and
 
 Feature 3: Reviews (Justin Lieng) - Members of the app will be able to write reviews for the food places of CSUF.
 
+
+## Design
+![image](https://user-images.githubusercontent.com/58461444/155461841-b89ac261-367f-47ef-8d30-acea7b680441.png)
+
+
 ## Progress
 ### Check-in 1
 #### Justin Lieng:
@@ -47,11 +52,11 @@ I completed writing the unit tests for the review class. Contrary to check-in 1,
 #### Todo list:
 1. In the next check-in I hope to create more classes as needed and try to use the review class inside the screen view.
 
-#### Developer 2 name:
-Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change. 
+#### Daniel Truong:
+Finished Login / Register screen as well as set up segue between Login / Register screen to Home Screen
 
 #### Todo list:
-1. Describe what you plan to accomplish by the next code checkin. You can check the milestone list for reference.
+1. Created Home Screen to display food places
 
 #### Nicholas Chung:
 I created unit tests and I modified the restaurantClass file a bit to make it work with the unit tests.
@@ -59,6 +64,20 @@ I created unit tests and I modified the restaurantClass file a bit to make it wo
 #### Todo list:
 1. Create a way to read restaurant information from Firebase database.
 
+### Check-in 3
 
-## Design
-![image](https://user-images.githubusercontent.com/58461444/155461841-b89ac261-367f-47ef-8d30-acea7b680441.png)
+#### Developer 1 name:
+What you've worked on
+#### Todo list:
+1. Your plan for next checkin
+
+#### Daniel Truong
+Fetched the food places data from Firebase and use TableViewUI to display those food places in Home Screen 
+#### Todo list:
+1. Create the Food places details, reviews + Submit Reviews functionality
+
+#### Developer 3 name:
+What you've worked on
+#### Todo list:
+1. Your plan for next checkin
+
