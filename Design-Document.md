@@ -20,6 +20,12 @@ Feature 2: Login/Registration (Daniel Truong) - Authorize user through email and
 
 Feature 3: Reviews (Justin Lieng) - Members of the app will be able to write reviews for the food places of CSUF.
 
+Feature 4: Profile Page (Justin Lieng) - 
+
+Feature 5: Favorites Page
+
+Feature 6: Search Bar
+
 ## Progress
 ### Check-in 1
 #### Justin Lieng:
