@@ -20,11 +20,6 @@ Feature 2: Login/Registration (Daniel Truong) - Authorize user through email and
 
 Feature 3: Reviews (Justin Lieng) - Members of the app will be able to write reviews for the food places of CSUF.
 
-
-## Design
-![image](https://user-images.githubusercontent.com/58461444/155461841-b89ac261-367f-47ef-8d30-acea7b680441.png)
-
-
 ## Progress
 ### Check-in 1
 #### Justin Lieng:
@@ -66,18 +61,24 @@ I created unit tests and I modified the restaurantClass file a bit to make it wo
 
 ### Check-in 3
 
-#### Developer 1 name:
-What you've worked on
+#### Developer 1 name: Justin Lieng
+I worked on creating a tab bar navigation that appears after logging into the app. The tab bar consists of three tabs: Home,Profile, and Favorites. With this feature, users will be able to navigate to different areas of the app that they can use. I did this by creating a segue from the login/register page directly to the tab bar navigation itself in order for it to appear. The tab bar navigation will automatically show the Home tab.
+
 #### Todo list:
-1. Your plan for next checkin
+1. I plan to further develop the tab bar navigation by filling the contents of the Profile and Favorites tab page. The Home tab page already has content. I also want to add more details into my reviewClass.swift file as needed and clean that up.
 
 #### Daniel Truong
 Fetched the food places data from Firebase and use TableViewUI to display those food places in Home Screen 
+
 #### Todo list:
 1. Create the Food places details, reviews + Submit Reviews functionality
 
 #### Developer 3 name:
 What you've worked on
+
 #### Todo list:
 1. Your plan for next checkin
 
+
+## Design
+![image](https://user-images.githubusercontent.com/58461444/155461841-b89ac261-367f-47ef-8d30-acea7b680441.png)
