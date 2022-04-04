@@ -79,12 +79,12 @@ Fetched the food places data from Firebase and use TableViewUI to display those 
 #### Todo list:
 1. Create the Food places details, reviews + Submit Reviews functionality
 
-#### Developer 3 name:
-What you've worked on
+#### Developer 3 name: Nicholas Chung
+Created a test array and have it display data on a different storyboard. 
 
 #### Todo list:
-1. Your plan for next checkin
-
+1. Try to create a search bar that can work with an array. 
+2. Try to have function that produces the table work when the arrary is located in a different file. 
 
 ## Design
 ![image](https://user-images.githubusercontent.com/58461444/155461841-b89ac261-367f-47ef-8d30-acea7b680441.png)
