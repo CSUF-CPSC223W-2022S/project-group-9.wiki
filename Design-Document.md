@@ -14,7 +14,7 @@ In our app, students can discover the food options of Cal State Fullerton and le
 ## Features
 <Feature #: (Developer Name)> - <Describe the purpose of the feature to help the reader imagine how this feature will work. If available, provide mock screens and descriptions of related features.>
 
-Feature 1: Restaurant Options (Nicholas Chung) - Displays the restaurant options of CSUF with a picture and name of the place.
+Feature 1: Restaurant Options (Daniel Truong) - Displays the restaurant options of CSUF with a picture and name of the place.
 
 Feature 2: Login/Registration (Daniel Truong) - Authorize user through email and display prompt for user to sign up if they haven't logged in
 
@@ -25,6 +25,12 @@ Feature 4: Profile Page (Justin Lieng) -
 Feature 5: Favorites Page
 
 Feature 6: Search Bar
+
+Feature 7: Restaurant Details + Reviews (Daniel Truong) - Users be able to see the restaurant reviews and see more information about it
+
+## Design
+![image](https://user-images.githubusercontent.com/58461444/155461841-b89ac261-367f-47ef-8d30-acea7b680441.png)
+
 
 ## Progress
 ### Check-in 1
@@ -86,5 +92,12 @@ Created a test array and have it display data on a different storyboard.
 1. Try to create a search bar that can work with an array. 
 2. Try to have function that produces the table work when the arrary is located in a different file. 
 
-## Design
-![image](https://user-images.githubusercontent.com/58461444/155461841-b89ac261-367f-47ef-8d30-acea7b680441.png)
+### Check-in 4
+
+#### Daniel Truong
+Food places detail screen 
+
+#### Todo list:
+1. Display the reviews on the detail screen
+2. Fine-tuning to detail screen
+
