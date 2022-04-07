@@ -101,3 +101,8 @@ Food places detail screen
 1. Display the reviews on the detail screen
 2. Fine-tuning to detail screen
 
+#### Developer 3 name: Nicholas Chung
+Allowed information of array to be usable in one file even though array itself is in another file.
+
+#### Todo list:
+1. Try to create a search bar that can work with an array. 
