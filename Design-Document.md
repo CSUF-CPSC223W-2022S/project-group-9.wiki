@@ -94,6 +94,13 @@ Created a test array and have it display data on a different storyboard.
 
 ### Check-in 4
 
+### Developer 1 name: Justin Lieng
+Displayed the user's favorites on the favorites page.
+
+### Todo list:
+1. I plan to touch up the displaying of the user's favorites to look like what it does on the Home Screen.
+2. Try to make the information on the profile page unique to each user.
+
 #### Daniel Truong
 Food places detail screen 
 
