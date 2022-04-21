@@ -29,7 +29,14 @@
 - [x] Fine-tuning food places detail screen with more details about the food places
 - [x] Adding Favorite screen to display favorite food places
 
+# Sprint 4
 
-# Sprint 4 (Current)
+## Milestones:
+- [x] Profile screen, favorite screen
+- [x] Fine-tuning food places detail screen with more details about the food places
+
+
+# Sprint 5 (Current)
+- [x] Adding star to the detail screen
 - [ ] use TableView to create UI for Review Screen (reviews)
 - [ ] Allow user to submit reviews and display it in food places detail
