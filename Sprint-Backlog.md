@@ -22,14 +22,14 @@
  - [x] Use TableView to create UI for Home Screen (food) 
  - [x] Display all food places with data fetched from Firebase
 
-# Sprint 3 (current)
+# Sprint 3 
 
 ## Milestones:
 - [x] Navigate to food places detail screen when user click on it
-- [ ] Fine-tuning food places detail screen with more details about the food places
-- [ ] Adding Favorite screen to display favorite food places
+- [x] Fine-tuning food places detail screen with more details about the food places
+- [x] Adding Favorite screen to display favorite food places
 
 
-# Sprint 4
+# Sprint 4 (Current)
 - [ ] use TableView to create UI for Review Screen (reviews)
 - [ ] Allow user to submit reviews and display it in food places detail
