@@ -113,3 +113,21 @@ Allowed information of array to be usable in one file even though array itself i
 
 #### Todo list:
 1. Try to create a search bar that can work with an array. 
+
+### Check-in 5
+
+### Developer 1 name: Justin Lieng
+
+
+### Todo list:
+
+#### Daniel Truong
+
+#### Todo list:
+
+#### Developer 3 name: Nicholas Chung
+Made search bar work when searching for something exact
+
+#### Todo list:
+1. Make the search bar work even when not searching exactly.
+
