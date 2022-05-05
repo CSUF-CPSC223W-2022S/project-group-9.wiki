@@ -11,9 +11,6 @@ There are constantly new students at Cal State Fullerton, whether it's first yea
 ### Summary
 In our app, students can discover the food options of Cal State Fullerton and leave reviews which can be anonymous. Our app is useful for those who need more information on food places.
 
-## Features
-<Feature #: (Developer Name)> - <Describe the purpose of the feature to help the reader imagine how this feature will work. If available, provide mock screens and descriptions of related features.>
-
 Feature 1: Restaurant Options (Daniel Truong) - Displays the restaurant options of CSUF with a picture and name of the place.
 
 Feature 2: Login/Registration (Daniel Truong) - Authorize user through email and display prompt for user to sign up if they haven't logged in
@@ -27,9 +24,6 @@ Feature 5: Favorites Page (Justin Lieng) - Displays the user's favorites restaur
 Feature 6: Search Bar (Nicholas Chung) - Searches with exact names using the search bar button.
 
 Feature 7: Restaurant Details + Reviews (Daniel Truong) - Users be able to see the restaurant reviews and see more information about it
-
-## Design
-![image](https://user-images.githubusercontent.com/58461444/155461841-b89ac261-367f-47ef-8d30-acea7b680441.png)
 
 ## Progress
 ### Check-in 1
@@ -123,3 +117,7 @@ Finished up the favorites page by completing the feature of displaying the user'
 
 #### Developer 3 name: Nicholas Chung
 Created the search bar function to allow the search bar button to work with exact searches.
+
+
+## Design
+![image](https://user-images.githubusercontent.com/58461444/155461841-b89ac261-367f-47ef-8d30-acea7b680441.png)
