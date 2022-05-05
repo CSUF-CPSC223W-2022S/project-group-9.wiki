@@ -20,17 +20,16 @@ Feature 2: Login/Registration (Daniel Truong) - Authorize user through email and
 
 Feature 3: Reviews (Justin Lieng) - Members of the app will be able to write reviews for the food places of CSUF.
 
-Feature 4: Profile Page (Justin Lieng) - 
+Feature 4: Profile Page (Justin Lieng) - Displays information about the user such as name, year, email, and number of reviews
 
-Feature 5: Favorites Page
+Feature 5: Favorites Page (Justin Lieng) - Displays the user's favorites restaurants. The user can add or remove restaurants in their favorites list.
 
-Feature 6: Search Bar
+Feature 6: Search Bar (Nicholas Chung) - Searches with exact names using the search bar button.
 
 Feature 7: Restaurant Details + Reviews (Daniel Truong) - Users be able to see the restaurant reviews and see more information about it
 
 ## Design
 ![image](https://user-images.githubusercontent.com/58461444/155461841-b89ac261-367f-47ef-8d30-acea7b680441.png)
-
 
 ## Progress
 ### Check-in 1
