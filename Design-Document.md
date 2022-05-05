@@ -33,7 +33,7 @@ I added a new file to the repository: reviewClass.swift. This file contains a cl
 #### Todo list:
 1. I plan on completing the unit tests for the feature that I worked on, which is reviews.
 
-#### Daniel; Truong:
+#### Daniel Truong:
 Adding Cocoapods and Firebase Auth dependencies, creating multiple screen for multi-screen navigation, refactor code files structure and architecture in MVC 
 
 #### Todo list:
