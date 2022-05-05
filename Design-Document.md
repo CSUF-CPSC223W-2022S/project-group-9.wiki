@@ -117,17 +117,10 @@ Allowed information of array to be usable in one file even though array itself i
 ### Check-in 5
 
 ### Developer 1 name: Justin Lieng
-
-
-### Todo list:
+Finished up the favorites page by completing the feature of displaying the user's favorite restaurants. This feature is directly connected to the newly added star button next to each restaurant on the home page. Finished up the profile page. 
 
 #### Daniel Truong
 
-#### Todo list:
 
 #### Developer 3 name: Nicholas Chung
-Made search bar work when searching for something exact
-
-#### Todo list:
-1. Make the search bar work even when not searching exactly.
-
+Created the search bar function to allow the search bar button to work with exact searches.
