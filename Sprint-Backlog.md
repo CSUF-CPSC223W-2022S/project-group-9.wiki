@@ -37,6 +37,8 @@
 
 
 # Sprint 5 (Current)
+
+## Milestones:
 - [x] Adding star to the detail screen
 - [x] Reviews get posted to Firebase
 - [x] Favorite feature 
