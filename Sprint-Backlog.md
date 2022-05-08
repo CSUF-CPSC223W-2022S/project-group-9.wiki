@@ -38,5 +38,7 @@
 
 # Sprint 5 (Current)
 - [x] Adding star to the detail screen
-- [ ] use TableView to create UI for Review Screen (reviews)
-- [ ] Allow user to submit reviews and display it in food places detail
+- [x] Reviews get posted to Firebase
+- [x] Favorite feature 
+- [x] Allow user to submit reviews
+- [ ] Display reviews
