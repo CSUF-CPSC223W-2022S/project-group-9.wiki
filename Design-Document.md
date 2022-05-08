@@ -113,7 +113,9 @@ Allowed information of array to be usable in one file even though array itself i
 Finished up the favorites page by completing the feature of displaying the user's favorite restaurants. This feature is directly connected to the newly added star button next to each restaurant on the home page. Finished up the profile page. 
 
 #### Daniel Truong
+Fixing login bug ( it logged you in despite you entered the password, user email wrong ), now it should prevent you from logging in for invalid credentials
 
+Complete reviews form UI and posting reviews to Firebase
 
 #### Developer 3 name: Nicholas Chung
 Created the search bar function to allow the search bar button to work with exact searches.
