@@ -25,6 +25,8 @@ Feature 6: Search Bar (Nicholas Chung) - Searches with exact names using the sea
 
 Feature 7: Restaurant Details + Reviews (Daniel Truong) - Users be able to see the restaurant reviews and see more information about it
 
+Feature 8: Map (Justin Lieng) - Displays a map of the campus that is color coded with the locations of the restaurants on campus.
+
 ## Progress
 ### Check-in 1
 #### Justin Lieng:
@@ -126,6 +128,11 @@ Complete reviews form UI and posting reviews to Firebase
 
 #### Developer 3 name: Nicholas Chung
 Created the search bar function to allow the search bar button to work with exact searches.
+
+### Final Changes
+
+### Justin Lieng
+Added a map feature which can be accessed on the last tab bar icon. This displays the map of the campus which is color coded with the restaurants. Added unit tests for the review class.
 
 
 ## Design
