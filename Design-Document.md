@@ -112,6 +112,13 @@ Allowed information of array to be usable in one file even though array itself i
 ### Developer 1 name: Justin Lieng
 Finished up the favorites page by completing the feature of displaying the user's favorite restaurants. This feature is directly connected to the newly added star button next to each restaurant on the home page. Finished up the profile page. 
 
+## Todo: Create the map for CSUF Food places:
+* Create a new View Controller 
+* Connect that View Controller to be a tab bar item
+* Drag an UIImage View to display the map
+* Connect the UIImage to be an IBOutlet
+* use the code in PlaceDetailVC to load the image (line 127, line 144)
+
 #### Daniel Truong
 Fixing login bug ( it logged you in despite you entered the password, user email wrong ), now it should prevent you from logging in for invalid credentials
 
