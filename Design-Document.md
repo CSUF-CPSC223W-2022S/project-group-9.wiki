@@ -134,6 +134,8 @@ Created the search bar function to allow the search bar button to work with exac
 ### Justin Lieng
 Added a map feature which can be accessed on the last tab bar icon. This displays the map of the campus which is color coded with the restaurants. Added unit tests for the review class.
 
+### Nicholas Chung
+Added back the units tests for the restaurant class. 
 
 ## Design
 ![image](https://user-images.githubusercontent.com/58461444/155461841-b89ac261-367f-47ef-8d30-acea7b680441.png)
